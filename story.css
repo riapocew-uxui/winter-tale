@@ -1,0 +1,32 @@
+body{background:radial-gradient(ellipse at center,#39456b,#121a34 82%)}
+#cover{display:block;padding:9cqw 0 2cqw;background:linear-gradient(transparent,#121932aa 42%,#101833fa);text-align:center}
+#cover h1{font:bold 5.2cqw/1 Georgia,serif;color:#fff4cd;letter-spacing:-.035em;text-shadow:0 .2cqw #773e2e,0 .4cqw 1cqw #160f25;margin:0 auto 1.5cqw}
+#titleText:before,#titleText:after{content:"✦";display:inline-block;color:#ffc974;font-size:.48em;vertical-align:middle;margin:0 1.6cqw;text-shadow:0 0 1cqw #ffb84e}
+#cover button,nav button,#options button,#hint{color:#fff3d4;border:.15cqw solid #f6d293;background:linear-gradient(#453451ed,#1b2241f5);box-shadow:inset 0 0 0 .22cqw #392232,inset 0 0 0 .3cqw #efc07888,0 .32cqw .65cqw #130f2944}
+#cover #start,#options button{background:radial-gradient(ellipse at top,#bd4552,#811e37 70%,#58182e);box-shadow:inset 0 0 0 .22cqw #7d253b,inset 0 0 0 .32cqw #ffd991aa,0 .34cqw #522136,0 .6cqw 1cqw #20162d66;text-shadow:0 2px 3px #4c1928}
+#cover #start{font-size:2.45cqw;padding:1.26cqw 3.4cqw}
+#cover #chapters{position:absolute;bottom:2.3cqw;left:2cqw;font-size:1.85cqw;padding:1cqw 2cqw}
+#menu{position:absolute;inset:auto 0 0;padding:2cqw 1cqw 3cqw;background:#161c36fa;border-top:1px solid #efc078}
+#menu button{margin:.45cqw;font-size:1.95cqw}
+#menu #close{display:block;margin:auto auto 1cqw;background:none;border:none;box-shadow:none}
+#options button{border-radius:1.8cqw;font-size:2.34cqw;gap:1cqw}
+#options svg{background:radial-gradient(#fffdf1,#ffdfa4);border-radius:50%;padding:.4cqw;width:6.25cqw;height:6.25cqw;box-shadow:0 0 0 .14cqw #ffce84}
+#options button.win{background:linear-gradient(#43816d,#194538)}
+#bar{background:#ffdf91;box-shadow:0 0 .5cqw #b16315;bottom:.4cqw}
+button:enabled:hover{filter:brightness(1.13)}
+@media(orientation:portrait){
+#cover #start{font-size:4vw;padding:2.2vw 4vw}#cover #chapters{font-size:3.3vw;padding:2.3vw}
+#menu button{font-size:4vw;padding:2.5vw}#options button{font-size:4vw;border-radius:4vw}#options svg{width:15vw;height:15vw;padding:1vw}
+aside{font:italic 4vw Georgia;color:#f1ddba;margin:1em auto;max-width:85vw}}
+#portrait{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+#cover{padding-bottom:1.15cqw;background:linear-gradient(transparent,#12193288 52%,#101833ef)}
+#cover h1{font-size:4.15cqw;margin-bottom:.75cqw}
+#cover #start{font-size:2.2cqw;padding:1cqw 3cqw}
+#cover #chapters{bottom:1.35cqw}
+@media(orientation:portrait){#cover #start{font-size:3.5vw;padding:1.5vw 3vw}}
+#stage #options{top:auto;bottom:0;gap:1.75cqw;padding:0 0 1.4cqw}
+#stage #options button{flex-direction:row;width:29cqw;height:8.45cqw;min-height:0;font-size:2.4cqw;border-radius:1.8cqw;padding:0 .6cqw;gap:.8cqw}
+#stage #options svg{width:6.25cqw;height:6.25cqw;padding:.4cqw}
+#stage:not(.choosing) #bar{display:none}
+#stage:not(.choosing) #options{pointer-events:none}
+#stage{background:#151e37 url(cabin.jpg) center/cover}
